@@ -5,10 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quality Problem Register</title>
     
-    <!-- Telegram Web App SDK: ทำให้ดึงชื่อและปรับสีตามแอป Telegram อัตโนมัติ -->
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
     
-    <!-- Supabase SDK: สำหรับต่อ Database -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     
     <style>
@@ -59,9 +57,9 @@
     </form>
 
     <script>
-        // 1. ใส่กุญแจ Supabase ของคุณตรงนี้
-        const SUPABASE_URL = 'https://emfpcycplfuyucwhvey.supabase.co'; // ลบ /rest/v1/ ออก
-        const SUPABASE_ANON_KEY = 'ใส่_API_KEY_ที่ก๊อปมาลงตรงนี้'; 
+        // 1. ใส่กุญแจ Supabase
+        const SUPABASE_URL = 'https://emfpcaycplfuyucwhvey.supabase.co';
+        const SUPABASE_ANON_KEY = 'sb_publishable__yfQFn03EJC-LvA_cdqf8Q_Yqg4c2U7'; 
         
         const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
